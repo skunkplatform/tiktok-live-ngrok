@@ -1,0 +1,19 @@
+{
+  "name": "tiktok-live-ngrok",
+  "version": "1.0.0",
+  "description": "Local Node.js bridge connecting TikTok Live events to Roblox via ngrok.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skunkplatform/tiktok-live-ngrok.git"
+  },
+  "author": "SkunkPlatform",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "tiktok-live-connector": "^2.6.0"
+  }
+}
